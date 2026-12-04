@@ -1,0 +1,9 @@
+{% comment %} Usage: {% include news-list.html limit=6 %} (omit limit for all items) {% endcomment %}
+{% assign n = include.limit | default: site.data.news.size %}
+<ul class="news-list">
+{% for item in site.data.news limit: n %}
+  {% assign d = item.date | append: "" %}
+  {% if d.size > 4 %}{% assign shown = d | append: "-01" | date: "%b %Y" %}{% else %}{% assign shown = d %}{% endif %}
+  <li><span class="news-date">{{ shown }}</span><span>{{ item.text | markdownify | remove: "<p>" | remove: "</p>" | strip }}</span></li>
+{% endfor %}
+</ul>

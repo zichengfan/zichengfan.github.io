@@ -11,8 +11,8 @@ locale                   : "en-US"
 site_theme               : "default"
 title                    : "Zicheng Fan"
 title_separator          : "-"
-name                     : &name "Zicheng"
-description              : &description "Urban Analytics Lab"
+name                     : &name "Zicheng Fan"
+description              : &description "Zicheng Fan, PhD candidate in GeoAI and Urban Analytics at the National University of Singapore. Research on street view imagery, GeoAI and urban analytics."
 url                      : https://zichengfan.github.io # the base hostname & protocol for your site e.g. "https://[your GitHub username].github.io" or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "zichengfan/zichengfan.github.io"
@@ -25,7 +25,7 @@ author:
   avatar           : "profile_zicheng.png"
   name             : "Zicheng Fan"
   pronouns         : # example: "she/her"  
-  bio              : "Urban Researcher"
+  bio              : "PhD Candidate, GeoAI and Urban Analytics"
   location         : "Singapore"
   employer         : "National University of Singapore"
   uri              : # URL
@@ -78,12 +78,14 @@ author:
 
 # Publication Category - The following the list of publication categories and their headings
 publication_category:
-  books:
-    title: 'Books'
   manuscripts:
-    title: 'Journal Articles'    
+    title: 'Journal Articles'
+  preprints:
+    title: 'Preprints and Manuscripts under Review'
   conferences:
     title: 'Conference Papers'
+  books:
+    title: 'Book Chapters'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"
@@ -218,9 +220,6 @@ collections:
     output: true
     permalink: /:collection/:path/
   publications:
-    output: true
-    permalink: /:collection/:path/
-  portfolio:
     output: true
     permalink: /:collection/:path/
   talks:

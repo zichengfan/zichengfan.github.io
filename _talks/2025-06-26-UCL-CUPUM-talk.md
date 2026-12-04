@@ -1,27 +1,38 @@
 ---
-title: "Computational Urban Planning and Urban Management Conference 2025"
+title: "Three Dimensional Street Scene Representation Learning for Street Frontage Classification"
 collection: talks
-type: "Talk"
+type: "Oral presentation"
 permalink: /talks/2025-06-26-UCL-CUPUM-talk
-venue: "Marshgate - Room 530, Centre for Advanced Spatial Analysis, University College London"
+venue: "19th International Conference on Computational Urban Planning and Urban Management (CUPUM 2025), Centre for Advanced Spatial Analysis, University College London"
 date: 2025-06-26
 location: "London, UK"
 ---
 
+I presented our [conference paper](/publication/2025-06-3dclassification) on learning 3D representations of street scenes from street view imagery to classify street frontages.
 
-<img src="{{ "/images/talks/cupum_london/UAL_photos.PNG" | relative_url }}" width="60%" style="max-width: 100%; height: auto;">
+<figure class="figure figure--medium">
+  <img src="{{ "/images/talks/cupum_london/personal_presentation_1.jpg" | relative_url }}" alt="My presentation at CUPUM 2025.">
+  <figcaption>My presentation at CUPUM 2025.</figcaption>
+</figure>
 
-A photo with Urban Analytics Lab members at UCL East.
+<div class="figure-row">
+  <figure class="figure"><img src="{{ "/images/talks/cupum_london/personal_presentation_2.jpg" | relative_url }}" alt="Presenting at CUPUM 2025"></figure>
+  <figure class="figure"><img src="{{ "/images/talks/cupum_london/personal_presentation_3.jpg" | relative_url }}" alt="Presenting at CUPUM 2025"></figure>
+</div>
 
-<img src="{{ "/images/talks/cupum_london/Open_lecture.jpg" | relative_url }}" width="60%" style="max-width: 100%; height: auto;">
+<figure class="figure figure--medium">
+  <img src="{{ "/images/talks/cupum_london/Open_lecture.jpg" | relative_url }}" alt="Open lecture of CUPUM 2025 by Prof Adam Dennett.">
+  <figcaption>Open lecture of CUPUM 2025 by Prof Adam Dennett.</figcaption>
+</figure>
 
-Open lecture of CUPUM by Prof Adam Dennett.
+<figure class="figure figure--medium">
+  <img src="{{ "/images/talks/cupum_london/UAL_photos.jpg" | relative_url }}" alt="With members of the Urban Analytics Lab at UCL East.">
+  <figcaption>With members of the Urban Analytics Lab at UCL East.</figcaption>
+</figure>
 
-<img src="{{ "/images/talks/cupum_london/personal_presentation_1.jpg" | relative_url }}" width="60%" style="max-width: 100%; height: auto;">
-My presentation on Thursday.
+<figure class="figure figure--medium">
+  <img src="{{ "/images/talks/cupum_london/Photo_with_Batty.JPG" | relative_url }}" alt="With Prof Michael Batty.">
+  <figcaption>With Prof Michael Batty.</figcaption>
+</figure>
 
-<img src="{{ "/images/talks/cupum_london/Photo_with_Batty.JPG" | relative_url }}" width="60%" style="max-width: 100%; height: auto;">
-
-A photo with Prof Micheal Batty in the last minute.
-
-<a href="https://www.ucl.ac.uk/bartlett/casa/about/cupum-2025">More information here</a>
+[More information](https://www.ucl.ac.uk/bartlett/casa/about/cupum-2025)

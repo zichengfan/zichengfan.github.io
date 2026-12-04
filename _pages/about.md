@@ -7,39 +7,53 @@ redirect_from:
   - /about.html
 ---
 
-I am a PhD candidate at the **Urban Analytics Lab**, National University of Singapore. My research interests lie at the intersection of urban morphology, spatial perception, and deep learning, with a special focus on **Street View Imagery (SVI)**, its usability and uncertainty as a research tool. I am currently engaged in investigating and simulating the complexity of human visual perception in 3D built environments.
+I am a PhD candidate in GeoAI and Urban Analytics at the **Urban Analytics Lab**, National University of Singapore, advised by Prof. Filip Biljecki. My research interests lie at the intersection of urban morphology, spatial perception, and deep learning, with a special focus on **Street View Imagery (SVI)**, its usability and uncertainty as a research tool. I am currently engaged in investigating and simulating the complexity of human visual perception in 3D built environments.
+
+News
+------
+{% include news-list.html limit=6 %}
+
+[All news](/news/)
 
 Education
 ------
-- Doctor of Philosophy, Architecture, National University of Singapore (on going)
-- Master of Research, Spatial Data Science and Visualisation, University College London
-- Master of Science, Space Syntax: Architecture and Cities, University College London
+- PhD in GeoAI and Urban Analytics, National University of Singapore, 2023–present
+- Master of Research in Spatial Data Science and Visualisation, University College London, 2021–2022
+- Master of Science in Space Syntax: Architecture and Cities, University College London, 2020–2021
+- Bachelor of Engineering in Urban and Rural Planning, Soochow University, 2015–2020
 
-Research Interest
+Research Interests
 ------
+- Representation learning, computer vision and geospatial artificial intelligence (GeoAI)
+- Street view imagery as spatial data infrastructure
+- Measuring crime, safety and inequality in urban environments
+
 **SVI and its 3D Potential**
 
-My research involves developing computational methods for 3D urban environment analysis. The following visualizations demonstrate SVI based reconstruction techniques used in urban perception studies:
+My research involves developing computational methods for 3D urban environment analysis. The following visualizations demonstrate SVI-based reconstruction techniques used in urban perception studies:
 
-<div style="display: flex; gap: 15px; margin: 20px 0;">
-  <div style="flex: 1;">
-    <img src="/images/about/point_cloud_rotation_day_scene.gif" alt="Point cloud rotation - day scene" style="width: 100%; height: auto; border: 1px solid #ddd;">
-    <p style="font-size: 14px; color: #666; margin-top: 8px; text-align: center;"><em>Day scene point cloud reconstruction</em></p>
-  </div>
-  
-  <div style="flex: 1;">
-    <img src="/images/about/point_cloud_rotation_night_scene.gif" alt="Point cloud rotation - night scene" style="width: 100%; height: auto; border: 1px solid #ddd;">
-    <p style="font-size: 14px; color: #666; margin-top: 8px; text-align: center;"><em>Night scene point cloud reconstruction</em></p>
-  </div>
+<div class="figure-row">
+  <figure class="figure">
+    <video autoplay loop muted playsinline preload="metadata" poster="{{ "/images/about/point_cloud_rotation_day_scene_poster.jpg" | relative_url }}" aria-label="Point cloud rotation, day scene">
+      <source src="{{ "/images/about/point_cloud_rotation_day_scene.mp4" | relative_url }}" type="video/mp4">
+    </video>
+    <figcaption>Day scene point cloud reconstruction</figcaption>
+  </figure>
+  <figure class="figure">
+    <video autoplay loop muted playsinline preload="metadata" poster="{{ "/images/about/point_cloud_rotation_night_scene_poster.jpg" | relative_url }}" aria-label="Point cloud rotation, night scene">
+      <source src="{{ "/images/about/point_cloud_rotation_night_scene.mp4" | relative_url }}" type="video/mp4">
+    </video>
+    <figcaption>Night scene point cloud reconstruction</figcaption>
+  </figure>
 </div>
 
-The method has been added to [ZenSVI](https://github.com/koito19960406/ZenSVI) a powerful toolset for collecting and analyzing SVI for scalable urban research. I am also involved in the development of [Voxcity](https://github.com/kunifujiwara/VoxCity), is a Python package that provides a seamless solution for grid-based 3D city model generation and urban simulation for cities worldwide.
+The method has been added to [ZenSVI](https://github.com/koito19960406/ZenSVI), a powerful toolset for collecting and analyzing SVI for scalable urban research. I am also involved in the development of [VoxCity](https://github.com/kunifujiwara/VoxCity), a Python package that provides a seamless solution for grid-based 3D city model generation and urban simulation for cities worldwide. More on the [Software](/software/) page.
 
-**Multie-modality Perception of Urban Environment**
+**Multi-modality Perception of Urban Environment**
 
-I have led and developped the Nighttime SVI project, to broadly collect day-night paired SVI across Singapore, and apply the data to map street-level lighting conditions across the city. The project was [reported in Nanyang Sin-Chew Lianhe Zaobao](https://zb.sg/g/yxBq), the largest Chinese newspaper in Singapore and featured in the front page.
+I have led and developed the Nighttime SVI project, to broadly collect day-night paired SVI across Singapore, and apply the data to map street-level lighting conditions across the city. The project was [reported in Nanyang Sin-Chew Lianhe Zaobao](https://zb.sg/g/yxBq), the largest Chinese newspaper in Singapore, and was featured on the front page.
 
-<div style="text-align: center; margin: 20px 0;">
-  <img src="/images/about/nighttime_svi_example.jpg" alt="Nighttime SVI example" style="width: 100%; height: auto; border: 1px solid #ddd;">
-  <p style="font-size: 14px; color: #666; margin-top: 8px;"><em>Example of nighttime Street View Imagery collected in Singapore</em></p>
-</div>
+<figure class="figure">
+  <img src="{{ "/images/about/nighttime_svi_example.jpg" | relative_url }}" alt="Nighttime SVI example">
+  <figcaption>Example of nighttime Street View Imagery collected in Singapore</figcaption>
+</figure>

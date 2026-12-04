@@ -1,0 +1,18 @@
+{% comment %}
+  Citation and link buttons for a publication.
+  Usage: {% include pub-links.html item=post %}
+  Front matter fields used: citation, doi, paperurl (local PDF), arxivurl,
+  codeurl, slidesurl, bibtexurl.
+{% endcomment %}
+{% assign p = include.item %}
+{% if p.citation %}<p class="pub-citation">{{ p.citation }}</p>{% endif %}
+{% if p.doi or p.paperurl or p.arxivurl or p.codeurl or p.slidesurl or p.bibtexurl %}
+<p class="pub-links">
+  {% if p.doi %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% endif %}
+  {% if p.paperurl %}<a href="{{ p.paperurl | relative_url }}">PDF</a>{% endif %}
+  {% if p.arxivurl %}<a href="{{ p.arxivurl }}">Preprint</a>{% endif %}
+  {% if p.codeurl %}<a href="{{ p.codeurl }}">Code</a>{% endif %}
+  {% if p.slidesurl %}<a href="{{ p.slidesurl | relative_url }}">Slides</a>{% endif %}
+  {% if p.bibtexurl %}<a href="{{ p.bibtexurl | relative_url }}">BibTeX</a>{% endif %}
+</p>
+{% endif %}

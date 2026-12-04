@@ -1,0 +1,146 @@
+/* ==========================================================================
+   Site-specific styles (figures, news, publication links, CV, software)
+   ========================================================================== */
+
+/* Figures and captions used in page content */
+.figure {
+  margin: 1.25em 0;
+  text-align: center;
+
+  img,
+  video {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0 auto;
+    border: 1px solid var(--global-border-color);
+  }
+
+  &--medium img,
+  &--medium video {
+    max-width: 640px;
+  }
+
+  figcaption {
+    margin: 0.5em auto 0;
+    font-family: inherit;
+    text-align: center;
+    font-size: $type-size-6;
+    font-style: italic;
+    color: var(--global-text-color-light);
+  }
+}
+
+.figure-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+  margin: 1.25em 0;
+
+  .figure {
+    flex: 1 1 240px;
+    margin: 0;
+  }
+}
+
+/* News list (homepage and /news/) */
+.news-list {
+  list-style: none;
+  margin: 0.5em 0 1em;
+  padding: 0;
+
+  li {
+    display: flex;
+    gap: 1em;
+    margin-bottom: 0.45em;
+    line-height: 1.5;
+  }
+
+  .news-date {
+    flex: 0 0 5.5em;
+    color: var(--global-text-color-light);
+    font-size: $type-size-6;
+    padding-top: 0.15em;
+  }
+}
+
+/* Publication citation and links */
+.pub-venue {
+  margin-bottom: 0.3em;
+}
+
+.pub-citation {
+  font-size: $type-size-6;
+  margin-bottom: 0.4em;
+}
+
+.pub-links {
+  margin: 0.3em 0 0.5em;
+
+  a {
+    display: inline-block;
+    margin: 0 0.4em 0.3em 0;
+    padding: 0.1em 0.6em;
+    font-size: $type-size-7;
+    border: 1px solid var(--global-link-color);
+    border-radius: $border-radius;
+    text-decoration: none;
+
+    &:hover {
+      background-color: var(--global-link-color);
+      color: #fff;
+    }
+  }
+}
+
+/* Web CV */
+.cv-download {
+  margin: 0.5em 0 1.5em;
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.cv-list {
+  list-style: none;
+  margin-left: 0;
+  padding-left: 0;
+
+  li {
+    display: flex;
+    justify-content: space-between;
+    gap: 1em;
+    margin-bottom: 0.5em;
+  }
+
+  .cv-when {
+    flex: 0 0 auto;
+    color: var(--global-text-color-light);
+    font-size: $type-size-6;
+    white-space: nowrap;
+  }
+}
+
+/* Software cards */
+.software-item {
+  @include clearfix();
+  margin-bottom: 2em;
+  padding-bottom: 1em;
+  border-bottom: 1px solid var(--global-border-color);
+
+  &:last-child {
+    border-bottom: none;
+  }
+
+  img {
+    margin-bottom: 1em;
+    border-radius: $border-radius;
+
+    @include breakpoint($medium) {
+      float: right;
+      width: 35%;
+      margin: 0 0 1em 1em;
+    }
+  }
+}
