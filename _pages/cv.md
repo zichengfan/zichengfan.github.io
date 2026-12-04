@@ -41,7 +41,7 @@ redirect_from:
 {% assign n_conf = site.publications | where: "category", "conferences" | size %}
 {% assign n_pre = site.publications | where: "category", "preprints" | size %}
 {% assign n_book = site.publications | where: "category", "books" | size %}
-{{ n_journal }} journal articles, {{ n_conf }} conference papers, {{ n_book }} book chapter and {{ n_pre }} preprints or manuscripts under review. The full list is on the [Publications](/publications/) page. Selected first-author work:
+{{ n_journal }} journal articles, {{ n_conf }} conference papers, {{ n_book }} book chapter{% if n_book != 1 %}s{% endif %} and {{ n_pre }} {% if n_pre == 1 %}preprint{% else %}preprints or manuscripts under review{% endif %}. The full list is on the [Publications](/publications/) page. Selected first-author work:
 
 - **Fan, Z.**, Feng, C.-C., Biljecki, F., 2025. [Coverage and bias of street view imagery in mapping the urban environment](/publication/2025-01-svi-coverage). *Computers, Environment and Urban Systems*.
 - **Fan, Z.**, Biljecki, F., 2024. [Nighttime Street View Imagery: A new perspective for sensing urban lighting landscape](/publication/2024-12-nighttime-svi). *Sustainable Cities and Society*.

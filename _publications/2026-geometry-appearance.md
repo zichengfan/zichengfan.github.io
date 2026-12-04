@@ -1,6 +1,7 @@
 ---
 title: 'Geometry and appearance encode distinct patterns of urban variation globally'
 collection: publications
+published: false  # temporarily hidden; delete this line to restore
 category: preprints
 permalink: /publication/2026-geometry-appearance
 date: 2026-06-01
