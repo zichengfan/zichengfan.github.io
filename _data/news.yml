@@ -7,8 +7,9 @@
   text: "Oral presentation at the [33rd International Conference on Geoinformatics (CPGIS 2026)](/talks/2026-07-geoinformatics) at NUS."
 - date: 2026-06
   text: "At [SSS15](/talks/2026-06-sss15-workshop) in Johor Bahru, hosted a workshop on ZenSVI and VoxCity and presented a [poster](/talks/2026-06-sss15-poster) on inter-visibility."
-- date: 2026
-  text: "Paper on [image-based mapping of landmark visibility](/publication/2025-05-landmark-visibility) accepted in *Cities*."
+# Temporarily hidden; uncomment to restore.
+# - date: 2026
+#   text: "Paper on [image-based mapping of landmark visibility](/publication/2025-05-landmark-visibility) accepted in *Cities*."
 - date: 2026-04
   text: "Co-authored paper [Vision2Slope](/publication/2026-04-vision2slope) published in the *International Journal of Geographical Information Science*."
 - date: 2025-11
