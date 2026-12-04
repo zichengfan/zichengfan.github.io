@@ -47,7 +47,7 @@ My research involves developing computational methods for 3D urban environment a
   </figure>
 </div>
 
-The method has been added to [ZenSVI](https://github.com/koito19960406/ZenSVI), a powerful toolset for collecting and analyzing SVI for scalable urban research. I am also involved in the development of [VoxCity](https://github.com/kunifujiwara/VoxCity), a Python package that provides a seamless solution for grid-based 3D city model generation and urban simulation for cities worldwide. More on the [Software](/software/) page.
+The method has been added to [ZenSVI](https://github.com/koito19960406/ZenSVI), a powerful toolset for collecting and analyzing SVI for scalable urban research. I am also involved in the development of [VoxCity](https://github.com/kunifujiwara/VoxCity), a Python package that provides a seamless solution for grid-based 3D city model generation and urban simulation for cities worldwide.
 
 **Multi-modality Perception of Urban Environment**
 

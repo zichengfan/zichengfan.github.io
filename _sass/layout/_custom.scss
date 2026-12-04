@@ -121,26 +121,3 @@
     white-space: nowrap;
   }
 }
-
-/* Software cards */
-.software-item {
-  @include clearfix();
-  margin-bottom: 2em;
-  padding-bottom: 1em;
-  border-bottom: 1px solid var(--global-border-color);
-
-  &:last-child {
-    border-bottom: none;
-  }
-
-  img {
-    margin-bottom: 1em;
-    border-radius: $border-radius;
-
-    @include breakpoint($medium) {
-      float: right;
-      width: 35%;
-      margin: 0 0 1em 1em;
-    }
-  }
-}
