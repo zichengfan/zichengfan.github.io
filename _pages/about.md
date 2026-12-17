@@ -51,9 +51,18 @@ The method has been added to [ZenSVI](https://github.com/koito19960406/ZenSVI), 
 
 **Multi-modality Perception of Urban Environment**
 
-I have led and developed the Nighttime SVI project, to broadly collect day-night paired SVI across Singapore, and apply the data to map street-level lighting conditions across the city. The project was [reported in Nanyang Sin-Chew Lianhe Zaobao](https://zb.sg/g/yxBq), the largest Chinese newspaper in Singapore, and was featured on the front page.
+I have led and developed the Nighttime SVI project, to broadly collect day-night paired SVI across Singapore, and apply the data to map street-level lighting conditions across the city. The project was [reported in Nanyang Sin-Chew Lianhe Zaobao](https://zb.sg/g/yxBq), the largest Chinese newspaper in Singapore, and was featured on the front page. It was also featured in [a graphics story on light pollution in Singapore](https://www.straitstimes.com/multimedia/graphics/2026/12/light-pollution-singapore/index.html) by The Straits Times.
 
 <figure class="figure">
   <img src="{{ "/images/about/nighttime_svi_example.jpg" | relative_url }}" alt="Nighttime SVI example">
   <figcaption>Example of nighttime Street View Imagery collected in Singapore</figcaption>
+</figure>
+
+**Visual Connections Between Urban Landmarks**
+
+Visibility is usually simulated from 3D models along lines of sight. In a study published in [*Cities*](/publication/2025-05-landmark-visibility), I instead map where landmarks can be seen by detecting them in street view imagery, and link these viewpoints into a network that shows how landmarks are visually connected through the streets.
+
+<figure class="figure">
+  <img src="{{ "/images/publications/landmark_visibility_six_cities.jpg" | relative_url }}" alt="Maps of landmark visibility from street view imagery, 3D simulation and Flickr photos for six landmarks">
+  <figcaption>Visibility of six landmarks in global cities, from street view imagery (blue), 3D simulation (red) and Flickr photos (orange)</figcaption>
 </figure>

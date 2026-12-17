@@ -45,7 +45,7 @@ redirect_from:
 
 - **Fan, Z.**, Feng, C.-C., Biljecki, F., 2025. [Coverage and bias of street view imagery in mapping the urban environment](/publication/2025-01-svi-coverage). *Computers, Environment and Urban Systems*.
 - **Fan, Z.**, Biljecki, F., 2024. [Nighttime Street View Imagery: A new perspective for sensing urban lighting landscape](/publication/2024-12-nighttime-svi). *Sustainable Cities and Society*.
-- **Fan, Z.**, Fujiwara, K., Liu, P., Zhang, F., Biljecki, F., 2026. [From Street View to Visual Networks: Image-based Mapping of Landmark Visibility and Urban Visual Connections](/publication/2025-05-landmark-visibility). *Cities* (accepted).
+- **Fan, Z.**, Fujiwara, K., Liu, P., Zhang, F., Biljecki, F., 2027. [From Street View to Visual Networks: Image-based Mapping of Landmark Visibility and Urban Visual Connections](/publication/2025-05-landmark-visibility). *Cities*.
 - **Fan, Z.**, Signorelli, V., 2024. [Is the noise still going on? Predicting repeat noise complaints with historical time course and random forest classifiers](/publication/2024-02-noise-complaints). *Environment and Planning B: Urban Analytics and City Science*.
 
 ## Teaching
@@ -79,6 +79,7 @@ Reviewer for *Computers, Environment and Urban Systems*; *Environment and Planni
 
 ## Media
 
+- The Straits Times, December 2026. Interactive graphics story on light pollution in Singapore, featuring our nighttime street view imagery work. [Link](https://www.straitstimes.com/multimedia/graphics/2026/12/light-pollution-singapore/index.html)
 - Lianhe Zaobao, November 2025. Front-page coverage of our work mapping Singapore's nighttime lighting with street view imagery. [Link](https://zb.sg/g/yxBq)
 
 ## Skills

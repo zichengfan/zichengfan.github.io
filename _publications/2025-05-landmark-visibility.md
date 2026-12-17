@@ -3,18 +3,31 @@ title: 'From Street View to Visual Networks: Image-based Mapping of Landmark Vis
 collection: publications
 category: manuscripts
 permalink: /publication/2025-05-landmark-visibility
-date: 2026-01-15
+date: 2027-01-03
 venue: 'Cities'
-status: 'accepted'
 excerpt: 'Can images be quantitatively applied to replace traditional LoS-based analysis, to investigate the visibility of urban objects at a large scale?'
-citation: '<strong>Fan, Z.</strong>, Fujiwara, K., Liu, P., Zhang, F., Biljecki, F., 2026. From Street View to Visual Networks: Image-based Mapping of Landmark Visibility and Urban Visual Connections. Cities (accepted).'
+citation: '<strong>Fan, Z.</strong>, Fujiwara, K., Liu, P., Zhang, F., Biljecki, F., 2027. From Street View to Visual Networks: Image-based Mapping of Landmark Visibility and Urban Visual Connections. Cities 181, 107928.'
+doi: '10.1016/j.cities.2026.107928'
 arxivurl: 'https://arxiv.org/abs/2505.11809'
 bibtexurl: '/files/bib/fan_landmark_2026.bib'
-thumbnail: '/images/publications/landmark_visibility.jpg'
+thumbnail: '/images/publications/landmark_visibility_framework.jpg'
 ---
 
-<img src="{{ "/images/publications/landmark_visibility.jpg" | relative_url }}" alt="" style="width: 90%; max-width: 100%; height: auto;">
+<figure class="figure">
+  <img src="{{ "/images/publications/landmark_visibility_framework.jpg" | relative_url }}" alt="Research framework: image-based visibility at single locations, visual connections in the street network, and the two case studies">
+  <figcaption>Research framework: landmark detection in street view imagery, the visual-spatial graph, and the two case studies.</figcaption>
+</figure>
+
+Urban visibility analysis traditionally relies on line-of-sight (LoS) simulations, which capture geometric occlusion. However, these approaches require accurate 3D data that are often unavailable and may not represent how visually distinctive urban landmarks are encountered from everyday street environments. We reformulate landmark visibility assessment as an urban visual search problem in image space by leveraging the widespread availability of street view imagery (SVI). Given a reference image of a target landmark, a Visual-Language Model (VLM) is applied to detect the landmark in direction- and zoom-controlled SVI. A successful detection indicates machine-recognised landmark presence at the corresponding viewpoint. Beyond isolated viewpoints, we construct a heterogeneous visual-spatial graph linking landmarks, street view locations, and the urban spaces that mediate them. It maps the locations and strengths of visual connections and indicates shared visual corridors among multiple landmarks. Using Google Street View panoramas captured during 2008–2024, we conducted two case studies. Across six well-known landmark structures in global cities, the image-based method achieves an overall detection accuracy of 87.1%, with a precision of 68.0% and an F1-score of 77.7% for landmark-visible locations. In a second case study along the River Thames in London, the heterogeneous graph reveals multi-landmark connections and identifies key mediating locations, including bridge decks, which commonly serve as viewpoints. The proposed method complements LoS-based visibility analysis in data-constrained settings. It also offers an early-stage screening tool for identifying visually sensitive urban spaces, with relevance to heritage view management, visual impact assessment, and urban planning.
+
+<figure class="figure">
+  <img src="{{ "/images/publications/landmark_visibility_six_cities.jpg" | relative_url }}" alt="Maps of landmark visibility from street view imagery, 3D simulation and Flickr photos for six landmarks">
+  <figcaption>Six landmarks in global cities: locations where the landmark is detected in street view imagery (blue), visible in 3D simulation (red), and where Flickr photos tagged with the landmark were taken (orange). Basemap: © OpenStreetMap contributors.</figcaption>
+</figure>
+
+<figure class="figure">
+  <img src="{{ "/images/publications/landmark_visibility_thames_paths.jpg" | relative_url }}" alt="Map of visual connection paths between ten landmarks along the River Thames in London">
+  <figcaption>Visual connections among ten landmarks along the River Thames, London. (a) Mean number of paths linking two landmarks through street view locations, per street segment. (b) Paths from the London Eye (left) and The Shard (right), with the strongest destinations labelled by connection strength. Basemap: © OpenStreetMap contributors.</figcaption>
+</figure>
 
 An earlier version is available on arXiv under the title *Image-based Visibility Analysis Replacing Line-of-Sight Simulation: An Urban Landmark Perspective*.
-
-Visibility analysis is one of the fundamental analytics methods in urban planning and landscape research, traditionally conducted through computational simulations based on the Line-of-Sight (LoS) principle. However, when assessing the visibility of named urban objects such as landmarks, geometric intersection alone fails to capture the contextual and perceptual dimensions of visibility as experienced in the real world. The study challenges the traditional LoS-based approaches by introducing a new, image-based visibility analysis method. Specifically, a Vision Language Model (VLM) is applied to detect the target object within a direction-zoomed Street View Image (SVI). Successful detection represents the object's visibility at the corresponding SVI location. Further, a heterogeneous visibility graph is constructed to address the complex interaction between observers and target objects. In the first case study, the method proves its reliability in detecting the visibility of six tall landmark constructions in global cities, with an overall accuracy of 87 %. Furthermore, it reveals broader contextual differences when the landmarks are perceived and experienced. In the second case, the proposed visibility graph uncovers the form and strength of connections for multiple landmarks along the River Thames in London, as well as the places where these connections occur. Notably, bridges on the River Thames account for approximately 30 % of total connections. Our method complements and enhances traditional LoS-based visibility analysis, and showcases the possibility of revealing the prevalent connection of any visual objects in the urban environment. It opens up new research perspectives for urban planning, heritage conservation, and computational social science.
