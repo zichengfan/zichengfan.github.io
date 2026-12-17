@@ -28,37 +28,27 @@ Research Interests
 - Street view imagery as spatial data infrastructure
 - Measuring crime, safety and inequality in urban environments
 
-**SVI and its 3D Potential**
+**Uncertainty and Reliability of Street View Imagery**
 
-My research involves developing computational methods for 3D urban environment analysis. The following visualizations demonstrate SVI-based reconstruction techniques used in urban perception studies:
+Street view imagery is now a common source for mapping cities, but each panorama sees only part of its surroundings. In a study published in [*Computers, Environment and Urban Systems*](/publication/2025-01-svi-coverage), I estimate how much of every building facade Google Street View covers in central London, by tracing lines of sight from panoramas to building outlines. About 62% of buildings are covered, at 12% of their facades on average, and non-residential buildings are over-represented. The publication page has an interactive sketch of the method.
 
-<div class="figure-row">
-  <figure class="figure">
-    <video autoplay loop muted playsinline preload="metadata" poster="{{ "/images/about/point_cloud_rotation_day_scene_poster.jpg" | relative_url }}" aria-label="Point cloud rotation, day scene">
-      <source src="{{ "/images/about/point_cloud_rotation_day_scene.mp4" | relative_url }}" type="video/mp4">
-    </video>
-    <figcaption>Day scene point cloud reconstruction</figcaption>
-  </figure>
-  <figure class="figure">
-    <video autoplay loop muted playsinline preload="metadata" poster="{{ "/images/about/point_cloud_rotation_night_scene_poster.jpg" | relative_url }}" aria-label="Point cloud rotation, night scene">
-      <source src="{{ "/images/about/point_cloud_rotation_night_scene.mp4" | relative_url }}" type="video/mp4">
-    </video>
-    <figcaption>Night scene point cloud reconstruction</figcaption>
-  </figure>
-</div>
+<figure class="figure">
+  <img src="{{ "/images/about/svi_coverage_map.jpg" | relative_url }}" alt="Map of central London buildings coloured by the share of their facade covered by street view imagery">
+  <figcaption>Share of each building facade covered by Google Street View in central London. Blue buildings are not covered. Basemap © OpenStreetMap contributors</figcaption>
+</figure>
 
-The method has been added to [ZenSVI](https://github.com/koito19960406/ZenSVI), a powerful toolset for collecting and analyzing SVI for scalable urban research. I am also involved in the development of [VoxCity](https://github.com/kunifujiwara/VoxCity), a Python package that provides a seamless solution for grid-based 3D city model generation and urban simulation for cities worldwide.
+I also contribute to open tools for this work, [ZenSVI](https://github.com/koito19960406/ZenSVI) for collecting and analysing street view imagery, and [VoxCity](https://github.com/kunifujiwara/VoxCity) for 3D city models and urban simulation.
 
-**Multi-modality Perception of Urban Environment**
+**Multimodal Sensing of Urban Environments**
 
-I have led and developed the Nighttime SVI project, to broadly collect day-night paired SVI across Singapore, and apply the data to map street-level lighting conditions across the city. The project was [reported in Nanyang Sin-Chew Lianhe Zaobao](https://zb.sg/g/yxBq), the largest Chinese newspaper in Singapore, and was featured on the front page. It was also featured in *[What Singapore loses to the light?](https://www.straitstimes.com/multimedia/graphics/2026/12/light-pollution-singapore/index.html)*, a graphics story on light pollution by The Straits Times.
+I have led and developed the Nighttime SVI project, to broadly collect day-night paired SVI across Singapore, and apply the data to map street-level lighting conditions across the city. The project was [reported in Nanyang Sin-Chew Lianhe Zaobao](https://zb.sg/g/yxBq), the largest Chinese newspaper in Singapore, and was featured on the front page. It was also featured in *[What Singapore loses to the light?](https://www.straitstimes.com/multimedia/graphics/2026/12/light-pollution-singapore/index.html)*, a graphics story on light pollution by The Straits Times. The open dataset now supports work comparing street-level and satellite nighttime light, published in [*Remote Sensing of Environment*](/publication/2027-01-sdgsat-nightlight), and I have contributed to a study using [street view video](/publication/2027-01-street-view-video), which adds movement and sound to street-level sensing.
 
 <figure class="figure">
   <img src="{{ "/images/about/nighttime_svi_example.jpg" | relative_url }}" alt="Nighttime SVI example">
   <figcaption>Example of nighttime Street View Imagery collected in Singapore</figcaption>
 </figure>
 
-**Visual Connections Between Urban Landmarks**
+**Visual Connections in Cities**
 
 Visibility is usually simulated from 3D models along lines of sight. In a study published in [*Cities*](/publication/2025-05-landmark-visibility), I instead map where landmarks can be seen by detecting them in street view imagery, and link these viewpoints into a network that shows how landmarks are visually connected through the streets.
 
