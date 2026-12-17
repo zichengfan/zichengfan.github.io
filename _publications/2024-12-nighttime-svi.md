@@ -19,5 +19,5 @@ Urban lighting reflects nocturnal activities and it is traditionally observed us
 
 **Media coverage**
 
-- The Straits Times, December 2026: [graphics story on light pollution in Singapore](https://www.straitstimes.com/multimedia/graphics/2026/12/light-pollution-singapore/index.html)
+- The Straits Times, December 2026: [*What Singapore loses to the light?*](https://www.straitstimes.com/multimedia/graphics/2026/12/light-pollution-singapore/index.html)
 - Lianhe Zaobao, November 2025: [front-page coverage](https://zb.sg/g/yxBq)

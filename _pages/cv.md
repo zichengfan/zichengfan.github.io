@@ -79,7 +79,7 @@ Reviewer for *Computers, Environment and Urban Systems*; *Environment and Planni
 
 ## Media
 
-- The Straits Times, December 2026. Interactive graphics story on light pollution in Singapore, featuring our nighttime street view imagery work. [Link](https://www.straitstimes.com/multimedia/graphics/2026/12/light-pollution-singapore/index.html)
+- The Straits Times, December 2026. *What Singapore loses to the light?* Interactive graphics story on light pollution in Singapore, featuring our nighttime street view imagery work. [Link](https://www.straitstimes.com/multimedia/graphics/2026/12/light-pollution-singapore/index.html)
 - Lianhe Zaobao, November 2025. Front-page coverage of our work mapping Singapore's nighttime lighting with street view imagery. [Link](https://zb.sg/g/yxBq)
 
 ## Skills
