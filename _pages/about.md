@@ -37,8 +37,6 @@ Street view imagery is now a common source for mapping cities, but each panorama
   <figcaption>Share of each building facade covered by Google Street View in central London. Blue buildings are not covered. Basemap © OpenStreetMap contributors</figcaption>
 </figure>
 
-I also contribute to open tools for this work, [ZenSVI](https://github.com/koito19960406/ZenSVI) for collecting and analysing street view imagery, and [VoxCity](https://github.com/kunifujiwara/VoxCity) for 3D city models and urban simulation.
-
 **Multimodal Sensing of Urban Environments**
 
 I have led and developed the Nighttime SVI project, to broadly collect day-night paired SVI across Singapore, and apply the data to map street-level lighting conditions across the city. The project was [reported in Nanyang Sin-Chew Lianhe Zaobao](https://zb.sg/g/yxBq), the largest Chinese newspaper in Singapore, and was featured on the front page. It was also featured in *[What Singapore loses to the light?](https://www.straitstimes.com/multimedia/graphics/2026/12/light-pollution-singapore/index.html)*, a graphics story on light pollution by The Straits Times. The open dataset now supports work comparing street-level and satellite nighttime light, published in [*Remote Sensing of Environment*](/publication/2027-01-sdgsat-nightlight), and I have contributed to a study using [street view video](/publication/2027-01-street-view-video), which adds movement and sound to street-level sensing.
