@@ -21,6 +21,13 @@
     max-width: 640px;
   }
 
+  &--demo iframe {
+    display: block;
+    width: 100%;
+    border: 1px solid var(--global-border-color);
+    background: #fff;
+  }
+
   figcaption {
     margin: 0.5em auto 0;
     font-family: inherit;

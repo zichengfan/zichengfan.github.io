@@ -1,0 +1,19 @@
+{% comment %}
+  Embeds a standalone interactive page from /demos/ in a figure.
+  Parameters: src (site path), title (for screen readers), caption, height (initial height in px; the page reports its own height once loaded).
+{% endcomment %}
+<figure class="figure figure--demo">
+  <iframe src="{{ include.src | relative_url }}" title="{{ include.title }}" loading="lazy" style="height: {{ include.height | default: 600 }}px" data-demo-frame></iframe>
+  <figcaption>{{ include.caption }}</figcaption>
+</figure>
+<script>
+  if (!window.demoFrameResize) {
+    window.demoFrameResize = true;
+    window.addEventListener('message', function (e) {
+      if (!e.data || typeof e.data.demoHeight !== 'number') return;
+      document.querySelectorAll('iframe[data-demo-frame]').forEach(function (f) {
+        if (f.contentWindow === e.source) f.style.height = Math.ceil(e.data.demoHeight) + 'px';
+      });
+    });
+  }
+</script>

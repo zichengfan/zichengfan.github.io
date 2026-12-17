@@ -1,5 +1,7 @@
 # News items, newest first. `text` is Markdown. The homepage shows the first six.
 - date: 2026-12
+  text: "A short video introducing our [*Cities* paper on landmark visibility](/publication/2025-05-landmark-visibility)."
+- date: 2026-12
   text: "Our nighttime street view imagery work was featured in the Straits Times graphics story [*What Singapore loses to the light?*](https://www.straitstimes.com/multimedia/graphics/2026/12/light-pollution-singapore/index.html)"
 - date: 2026-12
   text: "Paper on [image-based mapping of landmark visibility and urban visual connections](/publication/2025-05-landmark-visibility) published in *Cities*."

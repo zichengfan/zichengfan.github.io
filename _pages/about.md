@@ -63,6 +63,8 @@ I have led and developed the Nighttime SVI project, to broadly collect day-night
 Visibility is usually simulated from 3D models along lines of sight. In a study published in [*Cities*](/publication/2025-05-landmark-visibility), I instead map where landmarks can be seen by detecting them in street view imagery, and link these viewpoints into a network that shows how landmarks are visually connected through the streets.
 
 <figure class="figure">
-  <img src="{{ "/images/publications/landmark_visibility_six_cities.jpg" | relative_url }}" alt="Maps of landmark visibility from street view imagery, 3D simulation and Flickr photos for six landmarks">
-  <figcaption>Visibility of six landmarks in global cities, from street view imagery (blue), 3D simulation (red) and Flickr photos (orange)</figcaption>
+  <video controls playsinline preload="none" poster="{{ "/images/publications/landmark_visibility_video_poster.jpg" | relative_url }}" aria-label="Short video introducing the landmark visibility study">
+    <source src="{{ "/images/publications/landmark_visibility_video.mp4" | relative_url }}" type="video/mp4">
+  </video>
+  <figcaption>A short video introducing the study. Music "Deliberate Thought" by Kevin MacLeod (incompetech.com), CC BY 4.0</figcaption>
 </figure>
